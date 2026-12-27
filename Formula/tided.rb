@@ -1,8 +1,8 @@
 class Tided < Formula
   desc "Local context keeper CLI, daemon, and bounded read-only MCP server"
   homepage "https://tided.io"
-  url "https://github.com/tided-io/tided/archive/refs/tags/v0.1.0-rc.1.tar.gz"
-  sha256 "ab9ef988d862570992e6efd0c3ac1bee46715a694c6e7dd788ff05538dd4d182"
+  url "https://github.com/tided-io/tided/archive/refs/tags/v0.1.0-rc.2.tar.gz"
+  sha256 "1d7236af9943ce9ab1e9ce73235cfc99570406f96c2f9144379a5a9e5b1dae59"
   license "Apache-2.0"
 
   depends_on "go" => :build
