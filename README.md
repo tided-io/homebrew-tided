@@ -8,7 +8,7 @@ Official Homebrew tap for [TIDED](https://tided.io) (`tided-io/tided`, Apache-2.
 brew install tided-io/tided/tided
 ```
 
-This builds the standalone static `CGO_ENABLED=0` Go binary directly from the release tag (`v0.1.0-rc.2`), so macOS users get zero Gatekeeper warnings.
+This builds the standalone static `CGO_ENABLED=0` Go binary directly from the release tag (`v0.1.0-rc.3`), so macOS users get zero Gatekeeper warnings.
 
 Once Apple Developer Organization notarization is provisioned for `v0.1.0`, a signed and notarized binary Cask (`Casks/tided.rb`) will ship alongside this source-build Formula.
 
